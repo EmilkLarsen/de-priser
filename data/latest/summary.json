@@ -1,13 +1,13 @@
 {
  "date": "2026-12-01",
- "total_rows": 306478,
+ "total_rows": 306404,
  "chains": {
   "globus_de": {
-   "products": 85162,
+   "products": 95701,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18003.6
+   "expired": 113,
+   "seconds": 6347.4
   },
   "obi_de": {
    "products": 210650,
