@@ -1,13 +1,13 @@
 {
- "date": "2026-12-04",
- "total_rows": 306250,
+ "date": "2026-12-05",
+ "total_rows": 306253,
  "chains": {
   "globus_de": {
-   "products": 95597,
+   "products": 35556,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 147,
-   "seconds": 15199.2
+   "expired": 0,
+   "seconds": 18004.2
   },
   "obi_de": {
    "error": "HTTPError: HTTP Error 404: Not Found"
