@@ -2,8 +2,8 @@
  "date": "2026-12-16",
  "detail": {
   "globus_de": {
-   "rows": 96681,
-   "complete": false
+   "rows": 96622,
+   "complete": true
   },
   "obi_de": {
    "rows": 211702,
