@@ -2,11 +2,11 @@
  "date": "2026-12-24",
  "chains": {
   "globus_de": {
-   "products": 68056,
+   "products": 94974,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18004.1
+   "expired": 51,
+   "seconds": 13708.8
   }
  }
 }
