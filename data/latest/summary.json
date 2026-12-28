@@ -3,18 +3,14 @@
  "total_rows": 309812,
  "chains": {
   "globus_de": {
-   "products": 94865,
+   "products": 35393,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 14735.4
+   "seconds": 18002.6
   },
   "obi_de": {
-   "products": 200785,
-   "price_changes": 6,
-   "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18006.7
+   "error": "HTTPError: HTTP Error 404: Not Found"
   }
  }
 }
