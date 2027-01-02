@@ -1,12 +1,12 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "chains": {
   "globus_de": {
-   "products": 94917,
+   "products": 33865,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 79,
-   "seconds": 13425.0
+   "expired": 0,
+   "seconds": 18004.0
   }
  }
 }
